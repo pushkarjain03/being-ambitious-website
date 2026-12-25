@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link class="js-meta-favicon" rel="icon" type="image/png" href="favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Shopify Commerce Mastery — Build Shopify stores designed to convert, scale, and create seamless customer experiences.">
+  <title>Shopify Commerce Mastery | Growth Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#DA4E2D',
+            heading: '#111111',
+            muted: '#5c5854',
+            ba: {
+              bg: '#ffffff',
+              orange: '#DA4E2D',
+              orangeLight: '#f07030',
+              muted: '#5c5854',
+              dark: '#0c0c0c',
+              warm: '#faf8f5',
+              alt: '#f5f2ed'
+            }
+          },
+          fontFamily: {
+            display: ['"Garet"', 'sans-serif'],
+            body: ['"Garet"', 'sans-serif'],
+            condensed: ['"Bebas Neue"', 'sans-serif'],
+            editorial: ['"Bebas Neue"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css?v=10">
+  <style>
+    /* Restore high-contrast typography weights for Growth Lab design language */
+    .font-extrabold {
+      font-weight: 800 !important;
+    }
+
+    .font-bold {
+      font-weight: 700 !important;
+    }
+
+    .font-semibold {
+      font-weight: 600 !important;
+    }
+
+    h3,
+    .card-title {
+      font-weight: 700 !important;
+    }
+
+    h4 {
+      font-weight: 600 !important;
+    }
+
+    @media (min-width: 1024px) {
+      .sticky-phase-container {
+        position: sticky;
+        top: 100px;
+      }
+    }
+
+    .timeline-track {
+      position: relative;
+    }
+
+    @media (min-width: 1024px) {
+      .timeline-track::before {
+        content: '';
+        position: absolute;
+        left: 5px;
+        top: 8px;
+        bottom: 8px;
+        width: 1px;
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    .timeline-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 2px solid #1a1816;
+      flex-shrink: 0;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .timeline-item:hover .timeline-dot {
+      background-color: #DA4E2D;
+      border-color: #1a1816;
+      box-shadow: 0 0 8px rgba(232, 90, 26, 0.6);
+    }
+
+    .timeline-dot.active {
+      background-color: #DA4E2D;
+      border-color: #1a1816;
+      box-shadow: 0 0 10px rgba(232, 90, 26, 0.8);
+    }
+
+    .timeline-item {
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .timeline-item:hover {
+      transform: translateX(2px);
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+    }
+
+    .accordion-icon {
+      transition: transform 0.3s ease;
+    }
+
+    .bg-heading {
+      background-color: #1a1816 !important;
+    }
+  </style>
+<link rel="stylesheet" href="assets/styles/editorial.css?v=3"><script src="assets/scripts/editorial.js?v=3" defer></script><link rel="stylesheet" href="assets/styles/particle-hero.css?v=4">
+<script src="assets/scripts/particle-hero.js?v=4" defer></script>
+<script src="assets/scripts/text-reveal.js?v=4" defer></script>
+<script src="assets/scripts/cinematic-motion.js?v=4" defer></script>
+</head>
+
+<body class="font-body antialiased">
+
+  <div id="site-header"><header class="ba-nav"><button type="button" class="ba-menu-toggle" aria-expanded="false" aria-controls="ba-links" aria-label="Open menu"><span class="ba-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span></button><a href="home.html"><img alt="Being Ambitious" src="assets/logos/logo.png"></a><nav id="ba-links"><a href="home.html">Home</a><a href="about-us.html">About Us</a><details class="nav-group"><summary>Services</summary><div><a href="services.html">All services</a><a href="shopify-website-development.html">Shopify Website Development</a><a href="performance-marketing.html">Ads Management</a><a href="whatsapp-marketing.html">WhatsApp Management</a><a href="social-media-management.html">Premium Social Media Management</a><a href="content-production.html">Content Creation &amp; Production</a><a href="influencer-marketing.html">Data-Driven Influencer Marketing</a><a href="brand-launch.html">Brand Launch Support</a><a href="d2c-consulting.html">D2C Consulting &amp; Strategy</a></div></details><a href="case-studies.html">Case Studies</a><details class="nav-group"><summary>Growth Lab</summary><div><a href="growthlab.html">Growth Lab overview</a><a href="d2c-launchpad.html">D2C Launchpad Program</a><a href="d2c-growth-accelerator.html">D2C Growth Accelerator Program</a><a href="expert-consultation.html">Expert Consultation</a></div></details><details class="nav-group"><summary>Creator Connect</summary><div><a href="creatorconnect.html">About Creator Connect</a><a href="browse-creators.html">Browse Creators</a></div></details></nav><a class="ba-contact" href="https://wa.me/919313450242">Book a call ↗</a></header></div>
+
+  <main class="pt-[72px]">
+
+    <!-- HERO SECTION -->
+    <section class="page-hero relative overflow-hidden py-16 lg:py-24 border-b border-subtle bg-cover bg-center"
+      style="background-image: url('Images/Shopify Mastery Background.png');">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+          <!-- Left Column -->
+          <div class="lg:col-span-12 flex flex-col justify-center reveal">
+            <div class="breadcrumb mb-6">
+              <a href="growthlab.html"
+                class="inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline">&larr; Growth
+                Lab</a>
+            </div>
+            <span
+              class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Shopify
+              Commerce Mastery Program</span>
+            <h1
+              class="font-condensed font-semibold text-5xl lg:text-7xl text-heading tracking-normal uppercase leading-[1.0] max-w-4xl">
+              Build Stores That Don't Just Look Good.<br><span class="text-ba-orange">They Sell.</span>
+            </h1>
+            <p class="font-sans text-muted text-base lg:text-lg leading-relaxed mt-6 max-w-3xl">
+              Build, optimise and launch a high-converting Shopify business from scratch.
+            </p>
+            <div class="flex flex-wrap items-center gap-y-3 gap-x-6 mt-6">
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                Store Customization
+              </div>
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                High-Converting Product Pages
+              </div>
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                Backend App Stack
+              </div>
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                Mobile UX Optimization
+              </div>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="#curriculum"
+                class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-ba-orangeLight text-white font-display text-xs font-bold uppercase tracking-wider py-4 px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5">
+                Explore Program
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="#enroll"
+                class="inline-flex items-center justify-center gap-2 border-2 border-accent text-accent hover:bg-accent hover:text-white font-display text-xs font-bold uppercase tracking-wider py-4 px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5">
+                Enroll
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="py-12 border-b border-subtle bg-ba-warm/30">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">5</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">Core Modules</p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">1:1</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">Store Audits</p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">40</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">Program Hours</p>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">1200+</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">Websites Built
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Course
+            Overview</span>
+          <h2
+            class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+            Conversion-First <span class="text-ba-orange">Commerce</span></h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">Many online stores fail
+            because they prioritise aesthetics over conversion. This course teaches learners how to build stores that
+            customers trust and purchase from.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6 reveal">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Focus 01 ·
+                Conversion</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"Beautiful website with poor
+              conversions"</h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">Most storefronts look great but fail to
+              structure paths to checkout. Learn to build conversion-first layouts that turn traffic into transactions.
+            </p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Focus 02 ·
+                Experience</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"High checkout abandonment &amp; weak
+              UX"</h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">Friction on collection filters or checkout
+              pages kills sales. Optimize mobile checkouts, sticky CTAs, and localized payment configurations.</p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Focus 03 · Product
+                Page</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"Weak copy and poor product pages"</h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">If product descriptions don't build trust,
+              customers bounce. Write benefit-driven product copy, embed reviews, and set up dynamic metafields.</p>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Focus 04 ·
+                Systems</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"No automation and lack of analytics"
+            </h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">Operating without clear metrics restricts
+              scaling. Connect Google Analytics 4, configure pixels, and deploy automated backend email/SMS flows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARGET AUDIENCE -->
+    <section id="who-should-join" class="py-20 lg:py-28 bg-cover bg-center relative"
+      style="background-image: url('Images/D2C launchpad Background.png');">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Target
+            Audience</span>
+          <h2
+            class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+            Who Should <span class="text-ba-orange">Join?</span></h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">This mastery module is built
+            for builders and store managers who want to structure conversion-first commerce layouts.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal max-w-5xl mx-auto">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <span class="font-editorial text-4xl text-accent leading-none block mb-4">01</span>
+              <h3 class="font-display font-bold text-heading text-lg">Engineering Students</h3>
+              <p class="font-sans text-sm text-[#5c5854] mt-3 leading-relaxed">Technical minds wanting to apply logical
+                frameworks to building visual commerce apps, custom configurations, and high-speed backend integrations.
+              </p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <span class="font-editorial text-4xl text-accent leading-none block mb-4">02</span>
+              <h3 class="font-display font-bold text-heading text-lg">D2C Founders</h3>
+              <p class="font-sans text-sm text-[#5c5854] mt-3 leading-relaxed">Active brand owners wanting to optimize
+                their Shopify storefront, improve load times, design custom product pages, and run apps internally
+                without agency fees.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <span class="font-editorial text-4xl text-accent leading-none block mb-4">03</span>
+              <h3 class="font-display font-bold text-heading text-lg">Start a D2C Brand</h3>
+              <p class="font-sans text-sm text-[#5c5854] mt-3 leading-relaxed">Aspiring entrepreneurs looking to
+                customize layout designs, manage inventory, and launch a complete professional storefront independently.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE COMPETENCIES -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">What
+            You'll Learn</span>
+          <h2
+            class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+            Core <span class="text-ba-orange">Competencies</span></h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 reveal">
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Shopify Ecosystem &amp; Settings</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Store Setup &amp; Configurations</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Theme Selection &amp; OS 2.0
+              Customization</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Header &amp; Mobile Navigation
+              Hierarchy</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Collection Grids &amp; Tag Filtering
+              Logic</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Product Page Optimisation &amp; UX</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Conversion Copywriting &amp; Value
+              Hooks</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Trust Signals &amp; Customer Review
+              Syncs</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Upselling Systems &amp; Cart Drawers</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Backend Automation &amp; Klaviyo Flows</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Shopify Analytics &amp; GA4 Tracking</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Metafields &amp; Dynamic Page Logic</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300 col-span-1 sm:col-span-2">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm text-center w-full">Checkout Customization, UPI
+              Settings &amp; COD Limits</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRICULUM -->
+    <section class="py-20 lg:py-28 bg-cover bg-center relative" id="curriculum"
+      style="background-image: url('Images/D2C launchpad Background.png');">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Curriculum</span>
+          <h2
+            class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+            25 Days. <span class="text-ba-orange">Three Phases.</span> One Launched Store.</h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">Every session is hands-on —
+            you customize your active Shopify storefront.</p>
+        </div>
+
+        <div class="space-y-16 lg:space-y-24 reveal">
+
+          <!-- Phase 1 Grid Row -->
+          <div class="grid lg:grid-cols-12 gap-10 items-start lg:items-stretch">
+            <!-- LEFT: Stretched Phase Card -->
+            <div
+              class="lg:col-span-4 lg:h-0 lg:min-h-full rounded-2xl border border-white/10 shadow-lg text-white flex flex-row lg:flex-col justify-between items-center lg:items-stretch overflow-hidden p-4 lg:p-0 w-full"
+              style="background-color: #1b1b1b;">
+              <div class="flex flex-col lg:pt-8 lg:px-6 lg:pb-6 justify-center flex-grow lg:flex-grow-0">
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">PHASE 01 • DAYS
+                  1-9</span>
+                <h3
+                  class="font-editorial text-2xl lg:text-4xl text-white mt-1 lg:mt-1.5 tracking-wide uppercase leading-none">
+                  Foundation</h3>
+                <div class="hidden lg:block w-8 h-[2px] bg-accent mt-3 mb-4"></div>
+                <div class="flex items-center lg:items-start gap-2 mt-2 lg:mt-4">
+                  <div
+                    class="hidden sm:flex w-5 h-5 bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 rounded items-center justify-center shrink-0">
+                    <svg class="w-3.5 h-3.5 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-sans text-[11px] sm:text-xs font-bold text-white leading-tight">Days 1 – 9 <span
+                        class="hidden sm:inline lg:hidden">·</span> <span
+                        class="block sm:inline lg:block font-normal text-white/60 mt-0.5 lg:mt-1 text-[10px] sm:text-[11px]">Setup
+                        & Architecture</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-24 sm:w-32 lg:w-full lg:h-0 lg:flex-1 mt-auto shrink-0 overflow-hidden flex items-end justify-center">
+                <img src="Images/SM phase 1.png"
+                  class="w-full h-full object-contain object-bottom block mix-blend-screen" alt="Foundation">
+              </div>
+            </div>
+            <!-- RIGHT: Accordion Days -->
+            <div class="lg:col-span-8">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-6 h-px bg-accent"></span>
+                <span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-widest">Phase 01 ·
+                  Store Foundation</span>
+              </div>
+              <div class="space-y-2">
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="1">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        1 - 3</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Shopify Ecosystem &amp; Store Setup
+                      </h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Configuring Shopify base settings, general
+                      configurations, and domain setups.</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="2">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        4 - 6</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Theme Selection &amp; Visual Design
+                        System</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Typography, grid layouts, brand visual
+                      integration, and responsive theme setups.</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="3">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        7 - 9</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Catalog, Navigation &amp; Taxonomy
+                      </h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Structuring store navigation headers, building
+                      high-speed collection pages, filters, and tag models.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 2 Grid Row -->
+          <div class="grid lg:grid-cols-12 gap-10 items-start lg:items-stretch">
+            <!-- LEFT: Stretched Phase Card -->
+            <div
+              class="lg:col-span-4 lg:h-0 lg:min-h-full rounded-2xl border border-white/10 shadow-lg text-white flex flex-row lg:flex-col justify-between items-center lg:items-stretch overflow-hidden p-4 lg:p-0 w-full"
+              style="background-color: #1b1b1b;">
+              <div class="flex flex-col lg:pt-8 lg:px-6 lg:pb-6 justify-center flex-grow lg:flex-grow-0">
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">PHASE 02 • DAYS
+                  10-18</span>
+                <h3
+                  class="font-editorial text-2xl lg:text-4xl text-white mt-1 lg:mt-1.5 tracking-wide uppercase leading-none">
+                  Checkout & Conversion</h3>
+                <div class="hidden lg:block w-8 h-[2px] bg-accent mt-3 mb-4"></div>
+                <div class="flex items-center lg:items-start gap-2 mt-2 lg:mt-4">
+                  <div
+                    class="hidden sm:flex w-5 h-5 bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 rounded items-center justify-center shrink-0">
+                    <svg class="w-3.5 h-3.5 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-sans text-[11px] sm:text-xs font-bold text-white leading-tight">Days 10 – 18 <span
+                        class="hidden sm:inline lg:hidden">·</span> <span
+                        class="block sm:inline lg:block font-normal text-white/60 mt-0.5 lg:mt-1 text-[10px] sm:text-[11px]">Checkout
+                        & App Stack</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-24 sm:w-32 lg:w-full lg:h-0 lg:flex-1 mt-auto shrink-0 overflow-hidden flex items-end justify-center">
+                <img src="Images/SM Phase 2.png"
+                  class="w-full h-full object-contain object-bottom block mix-blend-screen" alt="Checkout & Conversion">
+              </div>
+            </div>
+            <!-- RIGHT: Accordion Days -->
+            <div class="lg:col-span-8">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-6 h-px bg-accent"></span>
+                <span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-widest">Phase 02 ·
+                  Checkout &amp; Conversion</span>
+              </div>
+              <div class="space-y-2">
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="4">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        10 - 12</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Product Page Optimisation &amp;
+                        Copywriting</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Implementing product media layouts, writing
+                      high-converting value copy, and designing benefit checklists.</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="5">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        13 - 15</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Trust Signals &amp; Conversion
+                        Boosters</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Customer review widgets, security badges, trust
+                      triggers, upselling bundles, and social proof setups.</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="6">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        16 - 18</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Checkout Customization &amp; UPI
+                        Payments</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">COD confirmation settings, instant UPI payment
+                      buttons, discount triggers, and custom checkout flows.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 3 Grid Row -->
+          <div class="grid lg:grid-cols-12 gap-10 items-start lg:items-stretch">
+            <!-- LEFT: Stretched Phase Card -->
+            <div
+              class="lg:col-span-4 lg:h-0 lg:min-h-full rounded-2xl border border-white/10 shadow-lg text-white flex flex-row lg:flex-col justify-between items-center lg:items-stretch overflow-hidden p-4 lg:p-0 w-full"
+              style="background-color: #1b1b1b;">
+              <div class="flex flex-col lg:pt-8 lg:px-6 lg:pb-6 justify-center flex-grow lg:flex-grow-0">
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">PHASE 03 • DAYS
+                  19-25</span>
+                <h3
+                  class="font-editorial text-2xl lg:text-4xl text-white mt-1 lg:mt-1.5 tracking-wide uppercase leading-none">
+                  Optimization</h3>
+                <div class="hidden lg:block w-8 h-[2px] bg-accent mt-3 mb-4"></div>
+                <div class="flex items-center lg:items-start gap-2 mt-2 lg:mt-4">
+                  <div
+                    class="hidden sm:flex w-5 h-5 bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 rounded items-center justify-center shrink-0">
+                    <svg class="w-3.5 h-3.5 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-sans text-[11px] sm:text-xs font-bold text-white leading-tight">Days 19 – 25 <span
+                        class="hidden sm:inline lg:hidden">·</span> <span
+                        class="block sm:inline lg:block font-normal text-white/60 mt-0.5 lg:mt-1 text-[10px] sm:text-[11px]">Speed
+                        & Customization</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-24 sm:w-32 lg:w-full lg:h-0 lg:flex-1 mt-auto shrink-0 overflow-hidden flex items-end justify-center">
+                <img src="Images/SM Phase 3.png"
+                  class="w-full h-full object-contain object-bottom block mix-blend-screen" alt="Optimization">
+              </div>
+            </div>
+            <!-- RIGHT: Accordion Days -->
+            <div class="lg:col-span-8">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-6 h-px bg-accent"></span>
+                <span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-widest">Phase 03 ·
+                  Speed &amp; Data</span>
+              </div>
+              <div class="space-y-2">
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="7">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        19 - 21</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Core Shopify Apps &amp; Automations
+                      </h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">WhatsApp cart recovery, loyalty offers, custom
+                      metafields, and automated backend workflows.</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="8">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        22 - 23</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Store Speed &amp; Mobile UX
+                        Optimisation</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Custom image compressions, script deferral
+                      configurations, mobile layout auditing, and sticky buy button optimization.</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="9">
+                    <div><span class="text-[10px] font-display font-extrabold text-accent uppercase tracking-wider">Days
+                        24 - 25</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Tracking Pixels &amp; Analytics GA4
+                        Setup</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Google Analytics 4 setup, Meta Conversions API
+                      integrations, Google Tag Manager config, and pixel event verification.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTCOMES STRIP -->
+    <div class="border-t border-b border-subtle bg-ba-warm/25 py-6 reveal">
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div class="flex items-center gap-3">
+          <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+          <span class="font-display font-extrabold text-heading text-sm uppercase tracking-wider">Shopify Mastery
+            First</span>
+          <span class="hidden md:inline text-muted/40">|</span>
+          <span class="font-sans text-xs text-muted">Build professional Shopify stores designed to convert and
+            scale.</span>
+        </div>
+        <div
+          class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs font-display font-extrabold uppercase tracking-widest">
+          <span>40 Hours</span>
+          <span class="text-muted/30">•</span>
+          <span>5 Core Modules</span>
+          <span class="text-muted/30">•</span>
+          <span>1 Launched Store</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOLLOW THE SYSTEM CTA -->
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-10 reveal">
+      <div
+        class="bg-accent rounded-3xl p-8 md:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-orange">
+        <div>
+          <span class="text-[10px] font-display font-extrabold text-white/70 uppercase tracking-widest">Your Shopify
+            Guarantee</span>
+          <h3 class="font-editorial text-3xl md:text-4xl text-white mt-1 tracking-wide uppercase">Build the Store.
+            Launch with Speed.</h3>
+        </div>
+        <a href="https://rzp.io/rzp/DRqELvf" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 bg-white hover:bg-ba-alt text-accent font-display text-xs font-bold uppercase tracking-wider py-4 px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 flex-shrink-0">
+          Enroll
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- MENTORSHIP TOOLKIT -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">All-Inclusive</span>
+          <h2
+            class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+            Not Just Lessons — <span class="text-ba-orange">A Shopify Toolkit</span></h2>
+          <p class="font-sans text-[#5c5854] text-base leading-relaxed mt-6 max-w-2xl mx-auto">Every project is built on
+            your live store — from custom product layouts to automated apps.</p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-8 reveal">
+          <!-- Left Card: What You Will Build -->
+          <div
+            class="bg-heading rounded-3xl p-8 lg:p-10 border border-white/10 shadow-xl flex flex-col gap-6 text-white">
+            <div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-widest">Program Projects</span>
+              <h3 class="font-display font-extrabold text-3xl text-white mt-2 tracking-wide uppercase">What You Will
+                Build</h3>
+            </div>
+            <div class="flex flex-col gap-5">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg flex-shrink-0 shadow-sm">
+                  🏪</div>
+                <div>
+                  <h4 class="font-display font-extrabold text-white text-base">Shopify Storefront &amp; Catalogue</h4>
+                  <p class="font-sans text-xs text-white/70 mt-1 leading-relaxed">Customize theme layouts, structure
+                    header/mobile menus, and configure product collections.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg flex-shrink-0 shadow-sm">
+                  🔄</div>
+                <div>
+                  <h4 class="font-display font-extrabold text-white text-base">Automated Workflows &amp; Journeys</h4>
+                  <p class="font-sans text-xs text-white/70 mt-1 leading-relaxed">Set up cart recovery automations,
+                    post-purchase offers, and user notification triggers.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg flex-shrink-0 shadow-sm">
+                  📊</div>
+                <div>
+                  <h4 class="font-display font-extrabold text-white text-base">Analytics Dashboard &amp; Tracking</h4>
+                  <p class="font-sans text-xs text-white/70 mt-1 leading-relaxed">Connect Google Analytics 4, configure
+                    Meta CAPI, and design a custom store data dashboard.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Right Card: What Learners Will Receive -->
+          <div class="bg-accent rounded-3xl p-8 lg:p-10 shadow-xl flex flex-col gap-6 text-white">
+            <div>
+              <span class="text-xs font-display font-bold text-white/80 uppercase tracking-widest">Program
+                Deliverables</span>
+              <h3 class="font-display font-extrabold text-3xl text-white mt-2 tracking-wide uppercase">What You Receive
+              </h3>
+            </div>
+            <div class="flex flex-col gap-5">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-lg flex-shrink-0">
+                  📹</div>
+                <div>
+                  <h4 class="font-display font-extrabold text-white text-base">Live Sessions &amp; Community</h4>
+                  <p class="font-sans text-xs text-white/80 mt-1 leading-relaxed">Access 25 days of live interactive
+                    classes, assignments, and a private network of commerce builders.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-lg flex-shrink-0">
+                  🧰</div>
+                <div>
+                  <h4 class="font-display font-extrabold text-white text-base">Templates &amp; Capstone Certificate</h4>
+                  <p class="font-sans text-xs text-white/80 mt-1 leading-relaxed">Get layout kits, app frameworks, a
+                    verified capstone project review, and your official certification.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-lg flex-shrink-0">
+                  🎁</div>
+                <div>
+                  <h4 class="font-display font-extrabold text-white text-base">₹25 Lakhs+ Tool Credits</h4>
+                  <p class="font-sans text-xs text-white/80 mt-1 leading-relaxed">Access exclusive enabler credits from
+                    partners like AWS ($5,000 credit), WebEngage ($25,000 credit), Gokwik, CRED, Shiprocket,
+                    Unicommerce, and Contlo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE & 1:1 MENTORSHIP -->
+    <section class="py-20 lg:py-28 bg-ba-warm/30">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 reveal">
+        <span
+          class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-10">Mentoring
+          &amp; Schedule</span>
+        <div class="grid lg:grid-cols-2 gap-12">
+          <div>
+            <h2
+              class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+              Programme <span class="text-ba-orange">Schedule</span></h2>
+            <p class="font-sans text-muted text-sm leading-relaxed mt-4">Every session detail is designed to fit your
+              schedule while ensuring deep execution focus.</p>
+            <div class="mt-8 space-y-3">
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Course Type</span>
+                <span class="font-display font-bold text-sm text-accent">Weekend Course</span>
+              </div>
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Timing</span>
+                <span class="font-display font-bold text-sm text-heading">9:00 AM – 1:00 PM IST</span>
+              </div>
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Days</span>
+                <span class="font-display font-bold text-sm text-heading">Saturday & Sunday</span>
+              </div>
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Program Duration</span>
+                <span class="font-display font-bold text-sm text-accent">40 Hours</span>
+              </div>
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Next Cohort</span>
+                <p class="font-display font-bold text-sm text-accent">Starts 18 July 2026 · Sat & Sun · 9:00 AM – 1:00
+                  PM IST · 40 Hours</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2
+              class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+              5 Milestones of <span class="text-ba-orange">1:1 Mentorship</span></h2>
+            <p class="font-sans text-muted text-sm leading-relaxed mt-4">Personal 1:1 sessions of 45 minutes at the most
+              critical points in your journey.</p>
+            <div class="mt-8 space-y-3">
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent flex items-center justify-center font-editorial text-white text-sm leading-none">1</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 1 · Week
+                    2</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Theme &amp; Navigation Hierarchy Review
+                  </h4>
+                  <p class="font-sans text-xs text-muted mt-1">Audit active store templates, collection hierarchies, and
+                    header layouts.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">2</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 2 · Week
+                    4</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Product Page &amp; Storytelling Audit
+                  </h4>
+                  <p class="font-sans text-xs text-muted mt-1">Audit value hooks copy, image galleries, description
+                    blocks, and review widgets.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">3</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 3 · Week
+                    5</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Payment Gateway &amp; Checkout Testing
+                  </h4>
+                  <p class="font-sans text-xs text-muted mt-1">Perform checkout speed run, check UPI button flows, and
+                    configure COD limits.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">4</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 4 · Week
+                    7</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Mobile Usability &amp; App Stack
+                    Optimization</h4>
+                  <p class="font-sans text-xs text-muted mt-1">Verify app weights, clean pixel scripts, and test mobile
+                    checkout cart behavior.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">5</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 5 · Week
+                    8</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Final Speed Optimization &amp; Pixel
+                    Validation</h4>
+                  <p class="font-sans text-xs text-muted mt-1">Verify Conversions API logs, test GA4 checkout steps, and
+                    run Google PageSpeed validations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENTORS -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 reveal">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Your
+            Mentors</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Learn From
+            People <span class="text-ba-orange">Who Built It</span></h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">Three mentors with real D2C
+            experience — not academics. They've built brands, spent ad budgets, negotiated with suppliers, and helped
+            250+ brands grow.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Akshay -->
+          <div
+            class="bg-white rounded-2xl border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-ba-warm/30">
+              <img src="assets/founders/akshay.jpg" alt="Akshay Banda" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h4 class="font-editorial text-2xl lg:text-3xl text-heading tracking-wide uppercase leading-none">Akshay
+                Banda</h4>
+              <p class="text-accent text-xs font-bold uppercase tracking-wider mt-1.5">Co-Founder &amp; Growth
+                Strategist</p>
+              <p class="font-sans text-sm text-[#222222] mt-4 leading-relaxed flex-grow">Performance marketing, unit
+                economics, analytics, scaling frameworks. 2x founder, Antler Portfolio Founder.</p>
+              <div class="mt-5 pt-4 border-t border-subtle flex flex-wrap gap-1.5">
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">D2C
+                  Growth</span>
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Full
+                  Funnel Marketing</span>
+              </div>
+            </div>
+          </div>
+          <!-- Honey -->
+          <div
+            class="bg-white rounded-2xl border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-ba-warm/30">
+              <img src="assets/founders/honey.jpg" alt="Honey Banda" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h4 class="font-editorial text-2xl lg:text-3xl text-heading tracking-wide uppercase leading-none">Honey
+                Banda</h4>
+              <p class="text-accent text-xs font-bold uppercase tracking-wider mt-1.5">Co-Founder &amp; Brand Growth
+                Specialist</p>
+              <p class="font-sans text-sm text-[#222222] mt-4 leading-relaxed flex-grow">UGC creation, brand building,
+                storytelling, creator partnerships. Has collaborated with Garnier, NewMe, Dot &amp; Key.</p>
+              <div class="mt-5 pt-4 border-t border-subtle flex flex-wrap gap-1.5">
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">UGC
+                  Creation</span>
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Brand
+                  Building</span>
+              </div>
+            </div>
+          </div>
+          <!-- Mahek -->
+          <div
+            class="bg-white rounded-2xl border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-ba-warm/30">
+              <img src="assets/founders/mahek.jpg" alt="Mahek Banda" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h4 class="font-editorial text-2xl lg:text-3xl text-heading tracking-wide uppercase leading-none">Mahek
+                Banda</h4>
+              <p class="text-accent text-xs font-bold uppercase tracking-wider mt-1.5">Luxury Brand Marketing Specialist
+              </p>
+              <p class="font-sans text-sm text-[#222222] mt-4 leading-relaxed flex-grow">Creative strategy, content
+                creation, campaign direction, luxury positioning. Expert in premium storefront communication and brand
+                narratives.</p>
+              <div class="mt-5 pt-4 border-t border-subtle flex flex-wrap gap-1.5">
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Luxury
+                  Brand Marketing</span>
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Creative
+                  Strategy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDENT TRANSFORMATION JOURNEYS (TESTIMONIALS) -->
+    <section class="section-spacing bg-ba-warm">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <span class="section-label">Internship Journeys</span>
+          <h2
+            class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading mt-4 tracking-wide leading-none uppercase">
+            Student Success Stories</h2>
+          <p class="font-sans text-muted mt-4">
+            Read how our 4th-year engineering interns applied their practical Shopify knowledge to manage and optimize
+            live store operations during their internships at Being Ambitious.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto reveal stagger-cards journeys-grid">
+          <!-- Journey 1 (Tanisha) -->
+          <div
+            class="bg-white rounded-3xl p-8 border border-subtle hover:border-accent/20 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-4 mb-6">
+                <div
+                  class="w-14 h-14 rounded-full bg-gradient-to-tr from-accent to-[#f5a623] text-white font-sans font-extrabold flex items-center justify-center text-lg shadow-sm">
+                  TA</div>
+                <div>
+                  <h3 class="font-sans font-bold text-heading text-lg">Tanisha</h3>
+                  <p class="font-sans text-accent text-xs font-semibold mt-0.5">4th Year Engineering Student · Being
+                    Ambitious Intern</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-4 pb-6 border-b border-subtle">
+                <div>
+                  <span class="font-sans text-[10px] text-faint uppercase font-bold tracking-wider block">Before
+                    Internship</span>
+                  <p class="font-sans text-xs text-muted mt-1 leading-relaxed">
+                    No experience with e-commerce operations or Shopify workflows.
+                  </p>
+                </div>
+                <div>
+                  <span class="font-sans text-[10px] text-accent uppercase font-bold tracking-wider block">After
+                    Internship</span>
+                  <p class="font-sans text-xs text-heading mt-1 font-semibold leading-relaxed">
+                    Managed store configurations and optimized active Shopify operations.
+                  </p>
+                </div>
+              </div>
+              <p class="font-sans text-xs text-ba-muted mt-4 leading-relaxed italic">
+                "During my internship at Being Ambitious, having practical Shopify knowledge was essential. I learned
+                how to manage daily store workflows, configure settings, and handle product catalogs efficiently without
+                any guesswork."
+              </p>
+            </div>
+            <div
+              class="font-sans mt-6 pt-4 border-t border-subtle flex justify-between items-center text-[10px] font-semibold uppercase tracking-wider text-accent">
+              <span>Course: Shopify Commerce Mastery</span>
+              <span class="text-green-600">Internship Project: Store Management & Workflows</span>
+            </div>
+          </div>
+
+          <!-- Journey 2 (Arjun) -->
+          <div
+            class="bg-white rounded-3xl p-8 border border-subtle hover:border-accent/20 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-4 mb-6">
+                <div
+                  class="w-14 h-14 rounded-full bg-gradient-to-tr from-accent to-[#f5a623] text-white font-sans font-extrabold flex items-center justify-center text-lg shadow-sm">
+                  AR</div>
+                <div>
+                  <h3 class="font-sans font-bold text-heading text-lg">Arjun</h3>
+                  <p class="font-sans text-accent text-xs font-semibold mt-0.5">4th Year Engineering Student · Being
+                    Ambitious Intern</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-4 pb-6 border-b border-subtle">
+                <div>
+                  <span class="font-sans text-[10px] text-faint uppercase font-bold tracking-wider block">Before
+                    Internship</span>
+                  <p class="font-sans text-xs text-muted mt-1 leading-relaxed">
+                    Unfamiliar with Shopify app integrations and third-party plugins.
+                  </p>
+                </div>
+                <div>
+                  <span class="font-sans text-[10px] text-accent uppercase font-bold tracking-wider block">After
+                    Internship</span>
+                  <p class="font-sans text-xs text-heading mt-1 font-semibold leading-relaxed">
+                    Developed Bundle Genie-like Shopify extension app.
+                  </p>
+                </div>
+              </div>
+              <p class="font-sans text-xs text-ba-muted mt-4 leading-relaxed italic">
+                "During my internship, I was tasked with integrating e-commerce apps. Using the training from the
+                course, I successfully developed a Bundle Genie-like Shopify extension app to enhance live store
+                operations."
+              </p>
+            </div>
+            <div
+              class="font-sans mt-6 pt-4 border-t border-subtle flex justify-between items-center text-[10px] font-semibold uppercase tracking-wider text-accent">
+              <span>Course: Shopify Commerce Mastery</span>
+              <span class="text-green-600">Internship Project: Shopify SaaS App Development & Integration using Bundle
+                Genie Concept</span>
+            </div>
+          </div>
+
+          <!-- Journey 3 (Samruddhi) -->
+          <div
+            class="bg-white rounded-3xl p-8 border border-subtle hover:border-accent/20 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-4 mb-6">
+                <div
+                  class="w-14 h-14 rounded-full bg-gradient-to-tr from-accent to-[#f5a623] text-white font-sans font-extrabold flex items-center justify-center text-lg shadow-sm">
+                  SA</div>
+                <div>
+                  <h3 class="font-sans font-bold text-heading text-lg">Samruddhi</h3>
+                  <p class="font-sans text-accent text-xs font-semibold mt-0.5">4th Year Engineering Student · Being
+                    Ambitious Intern</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-4 pb-6 border-b border-subtle">
+                <div>
+                  <span class="font-sans text-[10px] text-faint uppercase font-bold tracking-wider block">Before
+                    Internship</span>
+                  <p class="font-sans text-xs text-muted mt-1 leading-relaxed">
+                    Limited understanding of inventory operations and Shopify backend systems.
+                  </p>
+                </div>
+                <div>
+                  <span class="font-sans text-[10px] text-accent uppercase font-bold tracking-wider block">After
+                    Internship</span>
+                  <p class="font-sans text-xs text-heading mt-1 font-semibold leading-relaxed">
+                    Oversaw backend settings, product listing metafields, and operational tasks.
+                  </p>
+                </div>
+              </div>
+              <p class="font-sans text-xs text-ba-muted mt-4 leading-relaxed italic">
+                "I handled product management and backend operations during my Being Ambitious internship. The program
+                taught me how to configure the Shopify backend, manage bulk inventories, and execute real daily store
+                operations."
+              </p>
+            </div>
+            <div
+              class="font-sans mt-6 pt-4 border-t border-subtle flex justify-between items-center text-[10px] font-semibold uppercase tracking-wider text-accent">
+              <span>Course: Shopify Commerce Mastery</span>
+              <span class="text-green-600">Internship Project: Backend Operations & Product Management</span>
+            </div>
+          </div>
+
+          <!-- Journey 4 (Keertan) -->
+          <div
+            class="bg-white rounded-3xl p-8 border border-subtle hover:border-accent/20 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-4 mb-6">
+                <div
+                  class="w-14 h-14 rounded-full bg-gradient-to-tr from-accent to-[#f5a623] text-white font-sans font-extrabold flex items-center justify-center text-lg shadow-sm">
+                  KE</div>
+                <div>
+                  <h3 class="font-sans font-bold text-heading text-lg">Keertan</h3>
+                  <p class="font-sans text-accent text-xs font-semibold mt-0.5">4th Year Engineering Student · Being
+                    Ambitious Intern</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-4 pb-6 border-b border-subtle">
+                <div>
+                  <span class="font-sans text-[10px] text-faint uppercase font-bold tracking-wider block">Before
+                    Internship</span>
+                  <p class="font-sans text-xs text-muted mt-1 leading-relaxed">
+                    Struggled with visual customization of store layouts and Shopify themes.
+                  </p>
+                </div>
+                <div>
+                  <span class="font-sans text-[10px] text-accent uppercase font-bold tracking-wider block">After
+                    Internship</span>
+                  <p class="font-sans text-xs text-heading mt-1 font-semibold leading-relaxed">
+                    Customized live themes and adjusted layout navigation patterns.
+                  </p>
+                </div>
+              </div>
+              <p class="font-sans text-xs text-ba-muted mt-4 leading-relaxed italic">
+                "Theme customization was a key part of my internship at Being Ambitious. Thanks to the practical Shopify
+                learning in the course, I could confidently customize theme sections and navigation menus on live
+                stores."
+              </p>
+            </div>
+            <div
+              class="font-sans mt-6 pt-4 border-t border-subtle flex justify-between items-center text-[10px] font-semibold uppercase tracking-wider text-accent">
+              <span>Course: Shopify Commerce Mastery</span>
+              <span class="text-green-600">Internship Project: Theme Customisation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="py-20 lg:py-28 bg-ba-warm/30">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8 reveal">
+        <div class="text-center mb-16">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">FAQs</span>
+          <h2
+            class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-heading tracking-wide leading-none uppercase">
+            Frequently Asked <span class="text-ba-orange">Questions</span></h2>
+        </div>
+        <div class="space-y-3">
+          <div class="bg-white rounded-2xl border border-subtle shadow-sm overflow-hidden">
+            <button
+              class="w-full flex items-center justify-between p-6 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors">
+              <h4 class="font-display font-bold text-heading text-base pr-4">Do I need to know Liquid or HTML/CSS?</h4>
+              <span class="accordion-icon text-accent text-2xl font-light flex-shrink-0 w-7 text-center">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="font-sans text-sm text-muted px-6 pb-6 leading-relaxed">No. This program focuses on building and
+                customizing Shopify using theme customizers, template libraries, and modern visual page builders.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border border-subtle shadow-sm overflow-hidden">
+            <button
+              class="w-full flex items-center justify-between p-6 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors">
+              <h4 class="font-display font-bold text-heading text-base pr-4">Will you review my active Shopify store?
+              </h4>
+              <span class="accordion-icon text-accent text-2xl font-light flex-shrink-0 w-7 text-center">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="font-sans text-sm text-muted px-6 pb-6 leading-relaxed">Yes. During the 1:1 mentor sessions, we
+                will perform a live design, UX, and speed audit on your active Shopify store.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border border-subtle shadow-sm overflow-hidden">
+            <button
+              class="w-full flex items-center justify-between p-6 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors">
+              <h4 class="font-display font-bold text-heading text-base pr-4">Will you teach custom coding?</h4>
+              <span class="accordion-icon text-accent text-2xl font-light flex-shrink-0 w-7 text-center">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="font-sans text-sm text-muted px-6 pb-6 leading-relaxed">We cover basic HTML/CSS adjustments and
+                custom script insertions for pixels, but the core focus is on operator-led visual commerce building.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section id="enroll" style="scroll-margin-top: 100px;" class="py-20 lg:py-28 bg-heading reveal">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+        <span class="text-xs font-display font-bold uppercase tracking-widest text-accent">Ready to Start?</span>
+        <h2
+          class="font-condensed font-semibold text-4xl sm:text-6xl lg:text-7xl text-white tracking-wide leading-none uppercase mt-4">
+          Build a store designed <span class="text-ba-orange">to convert and scale.</span></h2>
+        <p class="font-sans text-white/60 text-base leading-relaxed mt-6 max-w-xl mx-auto">Starts 18 July 2026 · Sat &
+          Sun · 9:00 AM – 1:00 PM IST · Limited Seats.</p>
+        <p class="font-sans text-white text-xl mt-4">
+          Price: <span class="font-editorial text-3xl text-white/50 line-through mr-2">₹40,000</span> <span
+            class="font-editorial text-4xl text-accent font-bold">₹25,000</span> <span
+            class="text-[9px] font-sans text-white/60 uppercase tracking-wider block mt-1">Inclusive of Taxes</span>
+        </p>
+        <a href="https://rzp.io/rzp/DRqELvf" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-ba-orangeLight text-white font-display text-sm font-bold uppercase tracking-wider py-4 px-10 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 mt-10">
+          Enroll
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="chrome.js?v=3"></script>
+  <script src="main.js"></script>
+  <script src="animations.js?v=4"></script>
+  <script>
+    // =========================================================================
+    // PAYMENT GATEWAY CONFIGURATION
+    // To set up the payment gateway, simply paste the Razorpay/Payment link in the variable below.
+    // If the variable is empty, the buttons will fallback to the default WhatsApp contact flow.
+    // =========================================================================
+    const PAYMENT_GATEWAY_URL = "https://rzp.io/rzp/DRqELvf"; // <-- INSERT PAYMENT GATEWAY URL HERE
+
+    // Auto-bind payment redirect to all Enroll/Apply buttons if PAYMENT_GATEWAY_URL is configured
+    if (PAYMENT_GATEWAY_URL && PAYMENT_GATEWAY_URL.trim() !== "") {
+      document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (el) {
+        el.href = PAYMENT_GATEWAY_URL;
+      });
+    }
+
+    document.querySelectorAll('.accordion-trigger').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var item = btn.closest('.bg-white, .rounded-xl, .rounded-2xl');
+        var content = item.querySelector('.accordion-content');
+        var icon = btn.querySelector('.accordion-icon');
+        var isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+        if (isOpen) {
+          content.style.maxHeight = '0px';
+          icon.textContent = '+';
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          content.style.maxHeight = content.scrollHeight + 'px';
+          icon.textContent = '−';
+          icon.style.transform = 'rotate(0deg)';
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 30" width="160" height="30">
+  <circle cx="15" cy="15" r="10" stroke="#4CA824" stroke-width="2.5" fill="none"/>
+  <path d="M12 18 c2 -4 6 -4 8 0" stroke="#4CA824" stroke-width="2.5" fill="none"/>
+  <path d="M15 8 v14" stroke="#4CA824" stroke-width="1.5"/>
+  <text x="35" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="16" fill="#4CA824" letter-spacing="1">GARNIER</text>
+</svg>

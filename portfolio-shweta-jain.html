@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shweta Jain — Nutritionist and wellness creator portfolio. Healthy recipes, diet plans, and wellness content.">
+  <title>Shweta Jain — Creator Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { 
+            ba: { bg: '#ffffff', orange: '#DA4E2D', muted: '#5c5854' },
+            accent: '#DA4E2D',
+            heading: '#111111'
+          },
+          fontFamily: { 
+            display: ['"Garet"', 'sans-serif'], 
+            body: ['"Garet"', 'sans-serif'],
+            condensed: ['"Bebas Neue"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --font-display: 'Garet', sans-serif !important;
+      --font-body: 'Garet', sans-serif !important;
+    }
+    /* Play icon overlay for the reel cards */
+    .instagram-reel-card::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M9.5 7.5v9l7-4.5-7-4.5z'/%3E%3C/svg%3E");
+      background-size: 24px;
+      background-position: 58% center;
+      background-repeat: no-repeat;
+      background-color: rgba(0, 0, 0, 0.45);
+      border: 2.5px solid #fff;
+      border-radius: 50%;
+      z-index: 6;
+      pointer-events: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+    }
+    
+    .instagram-reel-card:hover::after {
+      background-color: rgba(0, 0, 0, 0.6);
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    @media (max-width: 767px) {
+      .instagram-reel-card::after {
+        width: 32px;
+        height: 32px;
+        background-size: 16px;
+        border-width: 2px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="assets/styles/editorial.css?v=3"><script src="assets/scripts/editorial.js?v=3" defer></script><link rel="stylesheet" href="assets/styles/particle-hero.css?v=4">
+<script src="assets/scripts/particle-hero.js?v=4" defer></script>
+<script src="assets/scripts/text-reveal.js?v=4" defer></script>
+<script src="assets/scripts/cinematic-motion.js?v=4" defer></script>
+</head>
+<body class="font-body antialiased bg-white text-heading">
+
+  <div id="site-header"><header class="ba-nav"><button type="button" class="ba-menu-toggle" aria-expanded="false" aria-controls="ba-links" aria-label="Open menu"><span class="ba-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span></button><a href="home.html"><img alt="Being Ambitious" src="assets/logos/logo.png"></a><nav id="ba-links"><a href="home.html">Home</a><a href="about-us.html">About Us</a><details class="nav-group"><summary>Services</summary><div><a href="services.html">All services</a><a href="shopify-website-development.html">Shopify Website Development</a><a href="performance-marketing.html">Ads Management</a><a href="whatsapp-marketing.html">WhatsApp Management</a><a href="social-media-management.html">Premium Social Media Management</a><a href="content-production.html">Content Creation &amp; Production</a><a href="influencer-marketing.html">Data-Driven Influencer Marketing</a><a href="brand-launch.html">Brand Launch Support</a><a href="d2c-consulting.html">D2C Consulting &amp; Strategy</a></div></details><a href="case-studies.html">Case Studies</a><details class="nav-group"><summary>Growth Lab</summary><div><a href="growthlab.html">Growth Lab overview</a><a href="d2c-launchpad.html">D2C Launchpad Program</a><a href="d2c-growth-accelerator.html">D2C Growth Accelerator Program</a><a href="expert-consultation.html">Expert Consultation</a></div></details><details class="nav-group"><summary>Creator Connect</summary><div><a href="creatorconnect.html">About Creator Connect</a><a href="browse-creators.html">Browse Creators</a></div></details></nav><a class="ba-contact" href="https://wa.me/919313450242">Book a call ↗</a></header></div>
+
+  <main class="pt-[72px]">
+
+    <!-- BREADCRUMB -->
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-8">
+      <a href="browse-creators.html" class="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-orange-light transition-colors">
+        &larr; Browse Creators
+      </a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="portfolio-hero">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7">
+            <div class="flex flex-wrap gap-2 mb-4 font-sans text-xs">
+              <span class="portfolio-tag">Nutritionist</span>
+              <span class="portfolio-tag">Wellness</span>
+              <span class="portfolio-tag">Healthy Recipes</span>
+              <span class="portfolio-tag">Lifestyle</span>
+            </div>
+            <h1 class="font-condensed text-[3.25rem] sm:text-[4.5rem] md:text-[6.5rem] lg:text-[7.5rem] uppercase font-semibold leading-[0.9] text-heading tracking-normal mt-4">Shweta Jain</h1>
+            <p class="font-sans text-[#DA4E2D] font-bold mt-2 text-lg">Nutritionist & Wellness Expert</p>
+            <h2 class="font-sans font-bold text-xl lg:text-2xl text-heading mt-6 leading-snug">Authentic nutrition advice and healthy lifestyle content.</h2>
+            <p class="font-sans text-sm sm:text-base text-muted max-w-lg leading-relaxed mt-4 mb-4 text-justify">I am a certified nutritionist and wellness creator. I design high-retention recipe videos, meal prep guides, and evidence-based wellness content that help health-focused brands connect with active, health-conscious consumers.</p>
+            <div class="flex flex-wrap gap-4 mt-8">
+              <a href="https://wa.me/919313450242?text=Hi%20Shweta%2C%20I%27d%20like%20to%20work%20with%20you%20on%20a%20wellness%20brand%20campaign." target="_blank" rel="noopener" class="btn-primary font-sans">Work With Me</a>
+            </div>
+          </div>
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="portfolio-hero-img-container w-full max-w-[380px]">
+              <img src="Images/shweta_jain.jpg" alt="Shweta Jain" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & AUDIENCE INSIGHTS -->
+    <section class="section-spacing bg-alt border-y border-subtle">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12">
+          <div class="lg:col-span-5">
+            <h2 class="font-condensed text-4xl sm:text-5xl font-semibold text-heading tracking-wide leading-none uppercase mt-2">The Creator<br>Behind the Content</h2>
+            <p class="font-sans text-sm text-[#5c5854] mt-5 leading-relaxed text-justify">Hey! I'm Shweta — a certified dietician, wellness consultant, and digital content creator. My mission is to make healthy eating simple, delicious, and attainable. By combining nutritional expertise with engaging, modern video editing, I build trust and drive conversions for health-oriented food and supplement brands.</p>
+            <p class="font-sans text-sm text-[#5c5854] mt-4 leading-relaxed text-justify">Currently based in Mumbai and open to brand partnerships, healthy recipe development, and wellness campaigns worldwide.</p>
+          </div>
+          <div class="lg:col-span-7">
+            <h3 class="font-sans font-bold text-lg text-heading mb-6">Audience & Performance Metrics</h3>
+            <div class="grid grid-cols-2 gap-4 font-sans">
+              <div class="metric-card">
+                <span class="text-[#5c5854] text-xs uppercase tracking-wider block font-semibold">Total Reach</span>
+                <span class="font-condensed font-bold text-4xl text-[#DA4E2D] mt-2 block">280K+</span>
+                <span class="text-muted text-xs mt-1 block">Monthly Unique Views</span>
+              </div>
+              <div class="metric-card">
+                <span class="text-[#5c5854] text-xs uppercase tracking-wider block font-semibold">Engagement Rate</span>
+                <span class="font-condensed font-bold text-4xl text-[#DA4E2D] mt-2 block">6.5%</span>
+                <span class="text-muted text-xs mt-1 block">Industry Avg: 2.3%</span>
+              </div>
+              <div class="metric-card">
+                <span class="text-[#5c5854] text-xs uppercase tracking-wider block font-semibold">Audience Interest</span>
+                <span class="font-condensed font-bold text-4xl text-[#DA4E2D] mt-2 block">75%</span>
+                <span class="text-muted text-xs mt-1 block">Health, Fitness & Food Focused</span>
+              </div>
+              <div class="metric-card">
+                <span class="text-[#5c5854] text-xs uppercase tracking-wider block font-semibold">Primary Age Group</span>
+                <span class="font-condensed font-bold text-4xl text-[#DA4E2D] mt-2 block">25–45</span>
+                <span class="text-muted text-xs mt-1 block">Premium Health-Conscious Buyers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED WORK / PROJECTS -->
+    <section class="section-spacing">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <div class="flex items-center justify-center gap-4 text-[10px] font-sans font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-6">
+            <span class="w-12 h-[1.5px] bg-[#DA4E2D]"></span>
+            SAMPLE WORK
+            <span class="w-12 h-[1.5px] bg-[#DA4E2D]"></span>
+          </div>
+          <h2 class="font-condensed text-4xl sm:text-6xl lg:text-7xl font-semibold text-heading tracking-wide leading-none uppercase max-w-4xl mx-auto">Recipe & Wellness Showcase</h2>
+          <p class="font-sans text-[#5c5854] mt-6 max-w-2xl mx-auto text-sm leading-relaxed">Scroll through some of my latest healthy cooking and nutrition reels.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center">
+          <!-- Card 1 -->
+          <div class="flex flex-col items-center">
+            <div class="instagram-reel-card mb-3">
+              <iframe src="https://www.instagram.com/reel/DSNadDFjGkg/embed/" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+              <a href="https://www.instagram.com/reel/DSNadDFjGkg/" target="_blank" rel="noopener noreferrer" class="absolute inset-0 z-10"></a>
+            </div>
+            <div class="px-1 text-center">
+              <span class="font-sans text-[#DA4E2D] text-xs font-bold uppercase tracking-wider block">Blinkit</span>
+              <h4 class="font-sans font-bold text-heading text-sm mt-1">High-Protein Recipes</h4>
+              <p class="font-sans text-xs text-[#5c5854] mt-1">Wellness campaigns and recipes highlighting gut health, energy and lifestyle with Blinkit.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="flex flex-col items-center">
+            <div class="instagram-reel-card mb-3">
+              <iframe src="https://www.instagram.com/reel/DZe7r1otqV0/embed/" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+              <a href="https://www.instagram.com/reel/DZe7r1otqV0/" target="_blank" rel="noopener noreferrer" class="absolute inset-0 z-10"></a>
+            </div>
+            <div class="px-1 text-center">
+              <span class="font-sans text-[#DA4E2D] text-xs font-bold uppercase tracking-wider block">The Oak Age</span>
+              <h4 class="font-sans font-bold text-heading text-sm mt-1">Healthy Breakfast Guides</h4>
+              <p class="font-sans text-xs text-[#5c5854] mt-1">Daily nutritional guidelines and breakfast tutorials in collaboration with The Oak Age.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="flex flex-col items-center">
+            <div class="instagram-reel-card mb-3">
+              <iframe src="https://www.instagram.com/reel/DXJKZXWhzWs/embed/" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+              <a href="https://www.instagram.com/reel/DXJKZXWhzWs/" target="_blank" rel="noopener noreferrer" class="absolute inset-0 z-10"></a>
+            </div>
+            <div class="px-1 text-center">
+              <span class="font-sans text-[#DA4E2D] text-xs font-bold uppercase tracking-wider block">Madhavprash</span>
+              <h4 class="font-sans font-bold text-heading text-sm mt-1">Gut Health & Wellness</h4>
+              <p class="font-sans text-xs text-[#5c5854] mt-1">Organic recipes, health benefits and evidence-based immunity tips with Madhavprash.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND COLLABORATIONS & SOCIAL PROOF -->
+    <section class="section-spacing-sm bg-alt border-y border-subtle">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-8">
+          <span class="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D]">Brand Collaborations</span>
+          <h3 class="font-condensed text-3xl sm:text-4xl font-semibold text-heading mt-4 tracking-wide leading-none uppercase">Trusted By Wellness & Health Food Brands</h3>
+        </div>
+        <div class="logo-marquee overflow-hidden py-4">
+          <div class="logo-marquee-track flex items-center gap-12">
+            <div class="flex items-center shrink-0 gap-14 px-4">
+              <img src="assets/logos/blinkit.svg" alt="Blinkit" class="h-9 md:h-10 w-auto object-contain">
+              <img src="assets/logos/the_oak_age.svg" alt="The Oak Age" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/madhavprash.svg" alt="Madhavprash" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/organic_india.svg" alt="Organic India" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/true_elements.svg" alt="True Elements" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/myfitness.svg" alt="MyFitness" class="h-8 md:h-9 w-auto object-contain">
+            </div>
+            <!-- Duplicated set for seamless infinite loop -->
+            <div class="flex items-center shrink-0 gap-14 px-4" aria-hidden="true">
+              <img src="assets/logos/blinkit.svg" alt="" class="h-9 md:h-10 w-auto object-contain">
+              <img src="assets/logos/the_oak_age.svg" alt="" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/madhavprash.svg" alt="" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/organic_india.svg" alt="" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/true_elements.svg" alt="" class="h-8 md:h-9 w-auto object-contain">
+              <img src="assets/logos/myfitness.svg" alt="" class="h-8 md:h-9 w-auto object-contain">
+            </div>
+          </div>
+        </div>
+        <div class="max-w-2xl mx-auto mt-12 bg-white border border-subtle p-8 rounded-2xl shadow-sm text-center">
+          <blockquote class="font-sans italic text-[#5c5854] leading-relaxed">"Shweta's recipe integration felt completely organic to her feed. The campaign exceeded our engagement benchmarks by 3x and led to a record-high referral sales week for our premium oats range."</blockquote>
+          <p class="font-sans text-sm font-semibold text-heading mt-4">— Brand Manager, True Elements</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES & RATES -->
+    <section class="section-spacing">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <div class="flex items-center justify-center gap-4 text-[10px] font-sans font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-6">
+            <span class="w-12 h-[1.5px] bg-[#DA4E2D]"></span>
+            SERVICES & PACKAGES
+            <span class="w-12 h-[1.5px] bg-[#DA4E2D]"></span>
+          </div>
+          <h2 class="font-condensed text-4xl sm:text-6xl lg:text-7xl font-semibold text-heading tracking-wide leading-none uppercase max-w-4xl mx-auto">Flexible Content Packages</h2>
+          <p class="font-sans text-[#5c5854] mt-6 max-w-2xl mx-auto text-sm leading-relaxed">Ready-to-pitch campaign templates that align with your growth objectives.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <!-- Tier 1 -->
+          <div class="premium-card p-8 flex flex-col justify-between">
+            <div>
+              <span class="font-sans text-xs font-bold uppercase tracking-wider text-[#DA4E2D]">Starter UGC Package</span>
+              <h3 class="font-condensed font-bold text-4xl text-heading mt-2">₹17,999</h3>
+              <p class="font-sans text-muted text-[10px] mt-0.5">Inclusive of GST</p>
+              <p class="font-sans text-[#5c5854] text-xs mt-1">Perfect for first collabs & recipe features</p>
+              <ul class="font-sans mt-6 space-y-3 text-[#5c5854] text-sm border-t border-subtle pt-6">
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 1 Recipe Video Reel</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> Product Placement & Voiceover</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 90-day Usage Rights</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 2 Revision Rounds</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/919313450242?text=Hi%20Shweta%2C%20I%27d%20like%20to%20book%20the%20Starter%20UGC%20Package." target="_blank" rel="noopener" class="btn-secondary w-full text-center mt-8 inline-block text-xs py-3 font-sans">Book Now</a>
+          </div>
+          <!-- Tier 2 -->
+          <div class="premium-card p-8 border-2 border-accent/25 flex flex-col justify-between relative">
+            <span class="absolute -top-3 right-6 bg-[#DA4E2D] text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full font-sans">Most Popular</span>
+            <div>
+              <span class="font-sans text-xs font-bold uppercase tracking-wider text-[#DA4E2D]">Creator Growth Pack</span>
+              <h3 class="font-condensed font-bold text-4xl text-heading mt-2">₹74,999</h3>
+              <p class="font-sans text-muted text-[10px] mt-0.5">Inclusive of GST</p>
+              <p class="font-sans text-[#5c5854] text-xs mt-1 font-semibold">5 Reels</p>
+              <ul class="font-sans mt-6 space-y-3 text-[#5c5854] text-sm border-t border-subtle pt-6">
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 5 Reels (IG/TikTok)</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 1 Story Set (3 frames)</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 1 Dedicated Product Review Post</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 180-day Usage Rights</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 3 Revision Rounds</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/919313450242?text=Hi%20Shweta%2C%20I%27d%20like%20to%20book%20the%20Creator%20Growth%20Pack." target="_blank" rel="noopener" class="btn-primary w-full text-center mt-8 inline-block text-xs py-3 font-sans">Book Now</a>
+          </div>
+          <!-- Tier 3 -->
+          <div class="premium-card p-8 flex flex-col justify-between">
+            <div>
+              <span class="font-sans text-xs font-bold uppercase tracking-wider text-[#DA4E2D]">Brand Scale Pack</span>
+              <h3 class="font-condensed font-bold text-4xl text-heading mt-2">₹1,29,999</h3>
+              <p class="font-sans text-muted text-[10px] mt-0.5">Inclusive of GST</p>
+              <p class="font-sans text-[#5c5854] text-xs mt-1 font-semibold">10 Reels</p>
+              <ul class="font-sans mt-6 space-y-3 text-[#5c5854] text-sm border-t border-subtle pt-6">
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 10 Reels</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> 2 Story Sets (5 frames)</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> Full Usage Rights (Perpetual)</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> Unlimited Revisions</li>
+                <li class="flex items-center gap-2"><span class="text-[#DA4E2D] font-bold">✓</span> Priority Wellness Consultation</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/919313450242?text=Hi%20Shweta%2C%20I%27d%20like%20to%20book%20the%20Brand%20Scale%20Pack." target="_blank" rel="noopener" class="btn-secondary w-full text-center mt-8 inline-block text-xs py-3 font-sans">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="chrome.js?v=3"></script>
+  <script src="main.js"></script>
+  <script src="animations.js?v=4"></script>
+</body>
+</html>

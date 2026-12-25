@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="D2C Launchpad — Build your D2C brand in 90 days. 90 live sessions, 5 one-on-one mentor sessions, founder community and Demo Day.">
+  <title>D2C Launchpad — 90-Day Founder Intensive | Growth Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#DA4E2D',
+            ba: {
+              bg: '#ffffff',
+              orange: '#DA4E2D',
+              orangeLight: '#f07030',
+              muted: '#5c5854',
+              dark: '#0c0c0c',
+              warm: '#faf8f5',
+              alt: '#f5f2ed'
+            }
+          },
+          fontFamily: {
+            display: ['"Garet"', 'sans-serif'],
+            body: ['"Garet"', 'sans-serif'],
+            editorial: ['"Bebas Neue"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css?v=1">
+  <style>
+    /* Restore high-contrast typography weights for Growth Lab design language */
+    .font-extrabold {
+      font-weight: 800 !important;
+    }
+
+    .font-bold {
+      font-weight: 700 !important;
+    }
+
+    .font-semibold {
+      font-weight: 600 !important;
+    }
+
+    /* Stronger contrast for card titles and section elements */
+    h3,
+    .card-title {
+      font-weight: 700 !important;
+    }
+
+    h4 {
+      font-weight: 600 !important;
+    }
+
+    /* Sticky Phase Cards Style */
+    @media (min-width: 1024px) {
+      .sticky-phase-container {
+        position: sticky;
+        top: 100px;
+      }
+    }
+
+    /* Curriculum Left Timeline Styles */
+    .timeline-track {
+      position: relative;
+    }
+
+    @media (min-width: 1024px) {
+      .timeline-track::before {
+        content: '';
+        position: absolute;
+        left: 5px;
+        top: 8px;
+        bottom: 8px;
+        width: 1px;
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    .timeline-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 2px solid #1a1816;
+      flex-shrink: 0;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .timeline-item:hover .timeline-dot {
+      background-color: #DA4E2D;
+      border-color: #1a1816;
+      box-shadow: 0 0 8px rgba(232, 90, 26, 0.6);
+    }
+
+    .timeline-dot.active {
+      background-color: #DA4E2D;
+      border-color: #1a1816;
+      box-shadow: 0 0 10px rgba(232, 90, 26, 0.8);
+    }
+
+    .timeline-item {
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .timeline-item:hover {
+      transform: translateX(2px);
+    }
+
+    /* Accordion transitions */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+    }
+
+    .accordion-icon {
+      transition: transform 0.3s ease;
+    }
+
+    .bg-heading {
+      background-color: #1a1816 !important;
+    }
+  </style>
+<link rel="stylesheet" href="assets/styles/editorial.css?v=3"><script src="assets/scripts/editorial.js?v=3" defer></script><link rel="stylesheet" href="assets/styles/particle-hero.css?v=4">
+<script src="assets/scripts/particle-hero.js?v=4" defer></script>
+<script src="assets/scripts/text-reveal.js?v=4" defer></script>
+<script src="assets/scripts/cinematic-motion.js?v=4" defer></script>
+</head>
+
+<body class="font-body antialiased">
+
+  <div id="site-header"><header class="ba-nav"><button type="button" class="ba-menu-toggle" aria-expanded="false" aria-controls="ba-links" aria-label="Open menu"><span class="ba-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span></button><a href="home.html"><img alt="Being Ambitious" src="assets/logos/logo.png"></a><nav id="ba-links"><a href="home.html">Home</a><a href="about-us.html">About Us</a><details class="nav-group"><summary>Services</summary><div><a href="services.html">All services</a><a href="shopify-website-development.html">Shopify Website Development</a><a href="performance-marketing.html">Ads Management</a><a href="whatsapp-marketing.html">WhatsApp Management</a><a href="social-media-management.html">Premium Social Media Management</a><a href="content-production.html">Content Creation &amp; Production</a><a href="influencer-marketing.html">Data-Driven Influencer Marketing</a><a href="brand-launch.html">Brand Launch Support</a><a href="d2c-consulting.html">D2C Consulting &amp; Strategy</a></div></details><a href="case-studies.html">Case Studies</a><details class="nav-group"><summary>Growth Lab</summary><div><a href="growthlab.html">Growth Lab overview</a><a href="d2c-launchpad.html">D2C Launchpad Program</a><a href="d2c-growth-accelerator.html">D2C Growth Accelerator Program</a><a href="expert-consultation.html">Expert Consultation</a></div></details><details class="nav-group"><summary>Creator Connect</summary><div><a href="creatorconnect.html">About Creator Connect</a><a href="browse-creators.html">Browse Creators</a></div></details></nav><a class="ba-contact" href="https://wa.me/919313450242">Book a call ↗</a></header></div>
+
+  <main class="pt-[72px]">
+
+    <!-- HERO SECTION -->
+    <section class="page-hero relative grid-bg overflow-hidden py-16 lg:py-24 border-b border-subtle">
+      <div class="hero-orb hero-orb-1 pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+          <!-- Left Column -->
+          <div class="lg:col-span-7 flex flex-col justify-center reveal">
+            <div class="breadcrumb mb-6">
+              <a href="growthlab.html"
+                class="inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline">&larr; Growth
+                Lab</a>
+            </div>
+            <span
+              class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">D2C
+              Launchpad Program</span>
+            <h1 class="font-editorial text-5xl lg:text-7xl text-heading tracking-wide uppercase leading-[1.0]">
+              Build Your <span class="text-ba-orange">D2C Brand</span><br>In 90 Days.
+            </h1>
+            <p class="font-sans text-muted text-base lg:text-lg leading-relaxed mt-6 max-w-2xl">
+              India's founder-intensive programme where you don't just learn D2C - you develop your brand, establish
+              your Shopify store, execute your first ads, and get your first customers. All in 90 days.
+            </p>
+            <div class="flex flex-wrap items-center gap-y-3 gap-x-6 mt-6">
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                90 Live Sessions
+              </div>
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                5 Personal 1:1 Sessions
+              </div>
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                Demo Day
+              </div>
+              <div class="flex items-center gap-2 text-sm text-heading font-semibold">
+                <span
+                  class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[10px] font-bold">✓</span>
+                Founder Community
+              </div>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="#curriculum"
+                class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-ba-orangeLight text-white font-display text-xs font-bold uppercase tracking-wider py-4 px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5">
+                View Curriculum
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <a href="#enroll"
+                class="inline-flex items-center justify-center gap-2 border-2 border-accent text-accent hover:bg-accent hover:!text-white font-display text-xs font-bold uppercase tracking-wider py-4 px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5">
+                Enroll
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column (Dynamic Visual Composition) -->
+          <div class="lg:col-span-5 flex items-center justify-center reveal">
+            <div
+              class="relative w-full max-w-[540px] aspect-[16/10] rounded-3xl overflow-hidden border border-accent/10 shadow-xl bg-ba-warm/30 p-2">
+              <img src="Images/hero_laptop_mockup.png" alt="D2C Launchpad Laptop Mockup"
+                class="w-full h-full object-cover rounded-2xl">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="py-12 border-b border-subtle bg-ba-warm/30">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">90</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">Live Sessions</p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">5</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">1:1 Mentor
+              Sessions</p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">17</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">Teaching Weeks
+            </p>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:border-accent/15 transition-all text-center flex flex-col items-center justify-center">
+            <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mb-4 shadow-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <p class="font-editorial text-5xl lg:text-6xl text-accent leading-none">350+</p>
+            <p class="text-[10px] font-display font-bold text-ba-muted uppercase tracking-widest mt-2">brands marketing
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW & PROBLEM STATEMENT -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Course
+            Overview</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Why Most
+            D2C Brands <span class="text-ba-orange">Never Get Off</span> The Ground</h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">Launching a consumer brand
+            today is deceptively easy. You can register a Shopify store in 10 minutes, set up an Instagram account in 2,
+            and start running ads with a few clicks. Yet, 95% of new D2C brands shut down within their first year. These
+            are the four walls every aspiring founder hits, and D2C Launchpad is built to break through all of them — in
+            order, in 90 days.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6 reveal">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Stage 01 ·
+                Validation</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"I have an idea but don't know where to
+              start"</h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">Most founders spend months researching and
+              planning without shipping anything. Week 1 ends with a validated niche and a product decision — not more
+              research.</p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Stage 02 · Build</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"I built a store but no one is buying"
+            </h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">A beautiful store with zero traffic is just
+              expensive furniture. Weeks 6–11 are entirely about acquisition — Meta, Google, influencers, email,
+              WhatsApp.</p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Stage 03 ·
+                Traffic</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"I'm getting sales but losing money"
+            </h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">Most D2C founders can't tell you their actual
+              CAC, LTV, or contribution margin. Week 14 fixes this with a live financial dashboard you build for your
+              own brand.</p>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="flex items-center gap-4 mb-5">
+              <div
+                class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white flex-shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-wider">Stage 04 · Scale</span>
+            </div>
+            <h4 class="font-display font-bold text-heading text-lg leading-snug">"I can't step away — the brand runs on
+              me"</h4>
+            <p class="font-sans text-sm text-muted mt-3 leading-relaxed">If you're the bottleneck, you have a job, not a
+              business. Week 15 is entirely about SOPs, your first hire, and building systems that work without you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARGET AUDIENCE (BUILT FOR EVERY KIND OF ASPIRING FOUNDER) -->
+    <section class="py-20 lg:py-28 bg-cover bg-center relative"
+      style="background-image: url('Images/D2C launchpad Background.png');">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Target
+            Audience</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Built For
+            Every Kind Of <span class="text-ba-orange">Aspiring Founder</span></h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">Whether you have an idea, a
+            product, or just the drive — D2C Launchpad meets you where you are.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <span class="font-editorial text-4xl text-accent leading-none block mb-4">01</span>
+              <h3 class="font-display font-bold text-heading text-base">Side Hustlers Going Full Time</h3>
+              <p class="font-sans text-xs text-muted mt-3 leading-relaxed">You have a product idea or passion project,
+                but are stuck in a 'day job'. We'll help you build a structured brand, run low-budget validation tests,
+                and build the confidence to go full-time.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <span class="font-editorial text-4xl text-accent leading-none block mb-4">02</span>
+              <h3 class="font-display font-bold text-heading text-base">Working Professionals</h3>
+              <p class="font-sans text-xs text-muted mt-3 leading-relaxed">You want to start a digital consumer business
+                but don't know how setup, logistics, or agency marketing works. We skip the theory and give you
+                operational roadmaps.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <span class="font-editorial text-4xl text-accent leading-none block mb-4">03</span>
+              <h3 class="font-display font-bold text-heading text-base">First-Time Entrepreneurs</h3>
+              <p class="font-sans text-xs text-muted mt-3 leading-relaxed">No prior experience needed. We cover
+                everything from product ideation to your first paid order, step-by-step with live support every day.</p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <span class="font-editorial text-4xl text-accent leading-none block mb-4">04</span>
+              <h3 class="font-display font-bold text-heading text-base">Small Business Owners</h3>
+              <p class="font-sans text-xs text-muted mt-3 leading-relaxed">You have a physical product or local
+                business, and want to build a proven multi-channel digital brand and online customer acquisition
+                channel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU'LL LEARN -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">What
+            You'll Learn</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Core <span
+              class="text-ba-orange">Competencies</span></h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 reveal">
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Product Selection &amp; Validation</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Brand Identity &amp; Naming</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Shopify Store Architecture</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Conversion-Focused Store Design</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Meta &amp; Google Ads Setup</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Creative Testing &amp; UGC Strategy</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Fulfillment &amp; Shipping Integrations</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Unit Economics &amp; Contribution
+              Margins</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Email &amp; WhatsApp Retention Systems</span>
+          </div>
+          <div
+            class="flex items-center gap-4 bg-white rounded-2xl p-6 border border-subtle shadow-sm hover:border-accent/20 hover:shadow-md transition-all duration-300">
+            <span class="w-2 h-2 rounded-full bg-accent flex-shrink-0"></span>
+            <span class="font-display font-semibold text-heading text-sm">Operational SOPs &amp; Scaling
+              Blueprints</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRICULUM SECTION -->
+    <section class="py-20 lg:py-28 bg-cover bg-center relative" id="curriculum"
+      style="background-image: url('Images/D2C launchpad Background.png');">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Curriculum</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">17 Weeks.
+            <span class="text-ba-orange">Three Phases.</span> One Launched Brand.</h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">Every session is hands-on —
+            you implement something real for your actual brand each day.</p>
+        </div>
+
+        <div class="space-y-16 lg:space-y-24 reveal">
+
+          <!-- Phase 1 Grid Row -->
+          <div class="grid lg:grid-cols-12 gap-10 items-start lg:items-stretch">
+            <!-- LEFT: Stretched Phase Card -->
+            <div
+              class="lg:col-span-4 lg:h-0 lg:min-h-full rounded-2xl border border-white/10 shadow-lg text-white flex flex-row lg:flex-col justify-between items-center lg:items-stretch overflow-hidden p-4 lg:p-0 w-full"
+              style="background-color: #1b1b1b;">
+              <div class="flex flex-col lg:pt-8 lg:px-6 lg:pb-6 justify-center flex-grow lg:flex-grow-0">
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">PHASE 01 • WEEKS
+                  1-5</span>
+                <h3
+                  class="font-editorial text-2xl lg:text-4xl text-white mt-1 lg:mt-1.5 tracking-wide uppercase leading-none">
+                  Foundation</h3>
+                <div class="hidden lg:block w-8 h-[2px] bg-accent mt-3 mb-4"></div>
+                <div class="flex items-center lg:items-start gap-2 mt-2 lg:mt-4">
+                  <div
+                    class="hidden sm:flex w-5 h-5 bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 rounded items-center justify-center shrink-0">
+                    <svg class="w-3.5 h-3.5 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-sans text-[11px] sm:text-xs font-bold text-white leading-tight">18 Jul – 22 Aug <span
+                        class="hidden sm:inline lg:hidden">·</span> <span
+                        class="block sm:inline lg:block font-normal text-white/60 mt-0.5 lg:mt-1 text-[10px] sm:text-[11px]">Build
+                        the Base Right</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-24 sm:w-32 lg:w-full lg:h-0 lg:flex-1 mt-auto shrink-0 overflow-hidden flex items-end justify-center">
+                <img src="Images/Phase 1.png" class="w-full h-full object-contain object-bottom block mix-blend-screen"
+                  alt="Foundation">
+              </div>
+            </div>
+            <!-- RIGHT: Accordion Weeks -->
+            <div class="lg:col-span-8">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-6 h-px bg-accent"></span>
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Phase 01 ·
+                  Foundation</span>
+              </div>
+              <div class="space-y-2">
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="1">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        1</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Mindset &amp; Category</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">TAM, niche positioning, customer persona draft</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="2">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        2</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Product &amp; Validation</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Sourcing, pricing model, supplier research</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="3">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        3</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Brand Identity</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Naming, visual direction, brand kit Canva/Figma
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="4">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        4</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Shopify Setup I</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Theme selection, navigation, first product page
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="5">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        5</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Shopify Setup II</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Apps stack, payments, shipping, pre-launch
+                      checklist</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 2 Grid Row -->
+          <div class="grid lg:grid-cols-12 gap-10 items-start lg:items-stretch">
+            <!-- LEFT: Stretched Phase Card -->
+            <div
+              class="lg:col-span-4 lg:h-0 lg:min-h-full rounded-2xl border border-white/10 shadow-lg text-white flex flex-row lg:flex-col justify-between items-center lg:items-stretch overflow-hidden p-4 lg:p-0 w-full"
+              style="background-color: #1b1b1b;">
+              <div class="flex flex-col lg:pt-8 lg:px-6 lg:pb-6 justify-center flex-grow lg:flex-grow-0">
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">PHASE 02 • WEEKS
+                  6-11</span>
+                <h3
+                  class="font-editorial text-2xl lg:text-4xl text-white mt-1 lg:mt-1.5 tracking-wide uppercase leading-none">
+                  Go to Market</h3>
+                <div class="hidden lg:block w-8 h-[2px] bg-accent mt-3 mb-4"></div>
+                <div class="flex items-center lg:items-start gap-2 mt-2 lg:mt-4">
+                  <div
+                    class="hidden sm:flex w-5 h-5 bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 rounded items-center justify-center shrink-0">
+                    <svg class="w-3.5 h-3.5 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-sans text-[11px] sm:text-xs font-bold text-white leading-tight">25 Aug – 3 Oct <span
+                        class="hidden sm:inline lg:hidden">·</span> <span
+                        class="block sm:inline lg:block font-normal text-white/60 mt-0.5 lg:mt-1 text-[10px] sm:text-[11px]">Get
+                        Your First 100 Orders</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-24 sm:w-32 lg:w-full lg:h-0 lg:flex-1 mt-auto shrink-0 overflow-hidden flex items-end justify-center">
+                <img src="Images/Phase 2.png" class="w-full h-full object-contain object-bottom block mix-blend-screen"
+                  alt="Go to Market">
+              </div>
+            </div>
+            <!-- RIGHT: Accordion Weeks -->
+            <div class="lg:col-span-8">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-6 h-px bg-accent"></span>
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Phase 02 · Go to
+                  Market</span>
+              </div>
+              <div class="space-y-2">
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="6">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        6</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Content &amp; Storytelling</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Phone photography, brand story, content calendar
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="7">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        7</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Meta Ads Setup</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Pixel setup, custom audiences, Campaign builder
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="8">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        8</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Meta Ads Scale</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Creative testing, hook design, budget optimization
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="9">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        9</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Google Ads</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Performance Max, search intent campaigns, keyword
+                      targeting</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="10">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        10</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">UGC &amp; Influencers</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Creative brief, influencer seeding, creator
+                      outreach</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="11">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        11</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Store Conversion</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">CRO, page speed, payment gateway optimization</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 3 Grid Row -->
+          <div class="grid lg:grid-cols-12 gap-10 items-start lg:items-stretch">
+            <!-- LEFT: Stretched Phase Card -->
+            <div
+              class="lg:col-span-4 lg:h-0 lg:min-h-full rounded-2xl border border-white/10 shadow-lg text-white flex flex-row lg:flex-col justify-between items-center lg:items-stretch overflow-hidden p-4 lg:p-0 w-full"
+              style="background-color: #1b1b1b;">
+              <div class="flex flex-col lg:pt-8 lg:px-6 lg:pb-6 justify-center flex-grow lg:flex-grow-0">
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">PHASE 03 • WEEKS
+                  12-17</span>
+                <h3
+                  class="font-editorial text-2xl lg:text-4xl text-white mt-1 lg:mt-1.5 tracking-wide uppercase leading-none">
+                  Scale &amp; Sustain</h3>
+                <div class="hidden lg:block w-8 h-[2px] bg-accent mt-3 mb-4"></div>
+                <div class="flex items-center lg:items-start gap-2 mt-2 lg:mt-4">
+                  <div
+                    class="hidden sm:flex w-5 h-5 bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 rounded items-center justify-center shrink-0">
+                    <svg class="w-3.5 h-3.5 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-sans text-[11px] sm:text-xs font-bold text-white leading-tight">6 Oct – 14 Nov <span
+                        class="hidden sm:inline lg:hidden">·</span> <span
+                        class="block sm:inline lg:block font-normal text-white/60 mt-0.5 lg:mt-1 text-[10px] sm:text-[11px]">Build
+                        a Business, Not a Store</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-24 sm:w-32 lg:w-full lg:h-0 lg:flex-1 mt-auto shrink-0 overflow-hidden flex items-end justify-center">
+                <img src="Images/Phase 3.png" class="w-full h-full object-contain object-bottom block mix-blend-screen"
+                  alt="Scale &amp; Sustain">
+              </div>
+            </div>
+            <!-- RIGHT: Accordion Weeks -->
+            <div class="lg:col-span-8">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-6 h-px bg-accent"></span>
+                <span class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Phase 03 · Scale
+                  &amp; Sustain</span>
+              </div>
+              <div class="space-y-2">
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="12">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        12</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Klaviyo Email Flow</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Welcome series, abandoned cart, post-purchase loop
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="13">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        13</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Retention Marketing</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">WhatsApp automation, loyalty offers, repeat buyers
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="14">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        14</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Logistics &amp; Ops</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Shiprocket setup, warehouse SOPs, customer support
+                      scripts</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="15">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        15</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Unit Economics</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">CAC/LTV dashboard, margins, cashflow template</p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="16">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        16</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Legal &amp; Finance</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">GST setup, trademark application, accounting setup
+                    </p>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl border border-subtle shadow-sm overflow-hidden">
+                  <button
+                    class="w-full flex items-center justify-between p-5 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors"
+                    data-week="17">
+                    <div><span class="text-[10px] font-display font-bold text-accent uppercase tracking-wider">Week
+                        17</span>
+                      <h4 class="font-display font-bold text-heading text-sm mt-0.5">Demo Day &amp; Pitching</h4>
+                    </div>
+                    <span
+                      class="accordion-icon text-accent text-xl font-light flex-shrink-0 ml-4 w-6 text-center">+</span>
+                  </button>
+                  <div class="accordion-content">
+                    <p class="font-sans text-sm text-muted px-5 pb-5">Graduation deliverables, investor pitch prep,
+                      scale roadmap</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTCOMES & METRICS STRIP -->
+    <div class="border-t border-b border-subtle bg-ba-warm/25 py-6 reveal">
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div class="flex items-center gap-3">
+          <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+          <span class="font-display font-bold text-heading text-sm uppercase tracking-wider">Hands-On Implementation
+            First</span>
+          <span class="hidden md:inline text-muted/40">|</span>
+          <span class="font-sans text-xs text-muted">You'll build, test, launch and scale your brand — step by
+            step.</span>
+        </div>
+        <div
+          class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs font-display font-bold text-accent uppercase tracking-widest">
+          <span>17 Weeks</span>
+          <span class="text-muted/30">•</span>
+          <span>90 Sessions</span>
+          <span class="text-muted/30">•</span>
+          <span>1 Launched Brand</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOLLOW THE SYSTEM CTA BANNER -->
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-10 reveal">
+      <div
+        class="bg-accent rounded-3xl p-8 md:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-orange">
+        <div>
+          <span class="text-[10px] font-display font-bold text-white/70 uppercase tracking-widest">Your Launch
+            Guarantee</span>
+          <h3 class="font-editorial text-3xl md:text-4xl text-white mt-1 tracking-wide uppercase">Follow the System.
+            Launch with Confidence.</h3>
+        </div>
+        <a href="https://pages.razorpay.com/pl_So1QqQS66Xjh4t/view" target="_blank" rel="noopener"
+          class="inline-flex items-center gap-2 bg-white hover:bg-ba-alt text-accent font-display text-xs font-bold uppercase tracking-wider py-4 px-8 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 flex-shrink-0">
+          Enroll
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- WHAT YOU RECEIVE / BENEFITS -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">All-Inclusive</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Not Just
+            Lessons — <span class="text-ba-orange">A Full Founder Toolkit</span></h2>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-8 reveal">
+          <!-- Left Card: Program Deliverables -->
+          <div
+            class="bg-heading rounded-3xl p-8 lg:p-10 border border-white/10 shadow-xl flex flex-col gap-6 text-white">
+            <div>
+              <span class="text-xs font-display font-bold text-accent uppercase tracking-widest">Program
+                Deliverables</span>
+              <h3 class="font-editorial text-3xl text-white mt-2 tracking-wide uppercase">What You Get</h3>
+            </div>
+            <div class="flex flex-col gap-5">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg flex-shrink-0 shadow-sm">
+                  📹</div>
+                <div>
+                  <h4 class="font-display font-bold text-white text-sm">90 Live Sessions</h4>
+                  <p class="font-sans text-xs text-white/70 mt-1 leading-relaxed">Five sessions every week for 90 days,
+                    8–10pm IST. Real-time Q&amp;A, founder reviews, and expert feedback on your actual brand — not
+                    hypotheticals.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg flex-shrink-0 shadow-sm">
+                  🎯</div>
+                <div>
+                  <h4 class="font-display font-bold text-white text-sm">Weekly Brand Assignments</h4>
+                  <p class="font-sans text-xs text-white/70 mt-1 leading-relaxed">Every week you implement something
+                    real for your brand. By Day 90 you have a live business, not just notes.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg flex-shrink-0 shadow-sm">
+                  🎓</div>
+                <div>
+                  <h4 class="font-display font-bold text-white text-sm">Demo Day + Certificate</h4>
+                  <p class="font-sans text-xs text-white/70 mt-1 leading-relaxed">Present your brand on Demo Day to
+                    mentors, investors, and peers. Walk away with a completion certificate and a story worth telling.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Right Card: Bonuses & Mentorship -->
+          <div class="bg-accent rounded-3xl p-8 lg:p-10 shadow-xl flex flex-col gap-6 text-white">
+            <div>
+              <span class="text-xs font-display font-bold text-white/80 uppercase tracking-widest">Bonuses &amp;
+                Mentorship</span>
+              <h3 class="font-editorial text-3xl text-white mt-2 tracking-wide uppercase">Exclusive Access</h3>
+            </div>
+            <div class="flex flex-col gap-5">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-lg flex-shrink-0">
+                  🧑‍🏫</div>
+                <div>
+                  <h4 class="font-display font-bold text-white text-sm">Personal 1:1 Sessions</h4>
+                  <p class="font-sans text-xs text-white/80 mt-1 leading-relaxed">45 minutes each, at the five most
+                    critical moments — product validation, store review, ads review, scaling strategy, final roadmap.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-lg flex-shrink-0">
+                  💬</div>
+                <div>
+                  <h4 class="font-display font-bold text-white text-sm">Private Founder Community</h4>
+                  <p class="font-sans text-xs text-white/80 mt-1 leading-relaxed">A curated cohort of serious founders.
+                    Peer feedback, collabs, accountability partnerships, and a network you'll use long after the course.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-lg flex-shrink-0">
+                  🧰</div>
+                <div>
+                  <h4 class="font-display font-bold text-white text-sm">50+ Templates &amp; Frameworks</h4>
+                  <p class="font-sans text-xs text-white/80 mt-1 leading-relaxed">Brand playbooks, ad copy templates,
+                    email flows, financial models, vendor checklists — every tool a D2C founder needs.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE & 1:1 MENTORSHIP -->
+    <section class="py-20 lg:py-28 bg-ba-warm/30">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 reveal">
+        <span
+          class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-10">Mentoring
+          &amp; Schedule</span>
+        <div class="grid lg:grid-cols-2 gap-12">
+          <div>
+            <h2 class="font-editorial text-4xl text-heading tracking-wide uppercase leading-[1.0]">Programme <span
+                class="text-ba-orange">Schedule</span></h2>
+            <p class="font-sans text-muted text-sm leading-relaxed mt-4">Every session detail is designed to fit your
+              schedule while ensuring deep execution focus.</p>
+            <div class="mt-8 space-y-3">
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Cohort Start Date</span>
+                <span class="font-display font-bold text-sm text-accent">Friday, 18 July 2026</span>
+              </div>
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Platform</span>
+                <span class="font-display font-bold text-sm text-heading">Zoom Live Sessions</span>
+              </div>
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Timing</span>
+                <span class="font-display font-bold text-sm text-heading">8:00 PM – 10:00 PM IST (Mon-Fri)</span>
+              </div>
+              <div
+                class="flex justify-between items-center bg-white rounded-xl px-5 py-4 border border-subtle shadow-sm">
+                <span class="font-sans text-sm text-muted">Demo Day</span>
+                <span class="font-display font-bold text-sm text-accent">15–16 November 2026</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2 class="font-editorial text-4xl text-heading tracking-wide uppercase leading-[1.0]">5 Milestones of <span
+                class="text-ba-orange">1:1 Mentorship</span></h2>
+            <p class="font-sans text-muted text-sm leading-relaxed mt-4">Personal 1:1 sessions of 45 minutes at the most
+              critical points in your journey.</p>
+            <div class="mt-8 space-y-3">
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent flex items-center justify-center font-editorial text-white text-sm leading-none">1</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 1 · Week
+                    2</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Product &amp; Niche Validation</h4>
+                  <p class="font-sans text-xs text-muted mt-1">Confirm product choice, margins, and supplier spec before
+                    committing to inventory.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">2</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 2 · Week
+                    5</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Full Store Audit</h4>
+                  <p class="font-sans text-xs text-muted mt-1">Detailed review of your storefront, collections
+                    structure, copy, and tracking pixels.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">3</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 3 · Week
+                    7</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Paid Campaigns Review</h4>
+                  <p class="font-sans text-xs text-muted mt-1">Audit active Meta ad sets, creative formats, CPA, and
+                    hook performance metrics.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">4</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 4 · Week
+                    13</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Scaling Roadmap</h4>
+                  <p class="font-sans text-xs text-muted mt-1">Align scaling goals, budgets, and automation sequences
+                    across retention channels.</p>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-subtle shadow-sm flex gap-4 items-start">
+                <span
+                  class="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center font-editorial text-accent text-sm leading-none">5</span>
+                <div>
+                  <p class="text-[10px] font-display font-bold text-accent uppercase tracking-widest">Milestone 5 · Week
+                    17</p>
+                  <h4 class="font-display font-bold text-heading text-sm mt-0.5">Demo Day Prep</h4>
+                  <p class="font-sans text-xs text-muted mt-1">Polish launch deliverables, operational dashboards, and
+                    pitch structure.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO SHOULD JOIN (8 CARDS) -->
+    <section id="who-should-join" class="py-20 lg:py-28 bg-cover bg-center relative border-t border-b border-subtle"
+      style="background-image: url('Images/D2C launchpad Background.png');">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Audience
+            Profile</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Who Should
+            <span class="text-ba-orange">Join?</span></h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">D2C Launchpad is designed for
+            dedicated operators, builders, and aspiring entrepreneurs who want to learn by doing.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                01</div>
+              <h4 class="font-display font-bold text-heading text-sm">Aspiring Entrepreneurs</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Ready to build and launch a real brand from
+                absolute scratch in 90 days.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                02</div>
+              <h4 class="font-display font-bold text-heading text-sm">Working Professionals</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Transitioning to ecommerce or retail startup
+                tracks with real-world launch experience.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                03</div>
+              <h4 class="font-display font-bold text-heading text-sm">Existing Business Owners</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Wanting to establish direct-to-consumer
+                storefronts and online distribution channels.</p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                04</div>
+              <h4 class="font-display font-bold text-heading text-sm">Marketing Professionals</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Eager to master active performance
+                acquisition, creative strategy, and analytics.</p>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                05</div>
+              <h4 class="font-display font-bold text-heading text-sm">Freelancers &amp; Consultants</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Looking to scale high-talent client packages
+                with structured D2C frameworks.</p>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                06</div>
+              <h4 class="font-display font-bold text-heading text-sm">Ecommerce Operators</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Needing robust conversion optimization tools
+                and operations systems.</p>
+            </div>
+          </div>
+          <!-- Card 7 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                07</div>
+              <h4 class="font-display font-bold text-heading text-sm">Students &amp; Tech Builders</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Seeking fast-structured hands-on business
+                building and execution skills.</p>
+            </div>
+          </div>
+          <!-- Card 8 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-subtle hover:border-accent/15 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div
+                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-display text-sm font-bold mb-4">
+                08</div>
+              <h4 class="font-display font-bold text-heading text-sm">Startup Founders</h4>
+              <p class="font-sans text-xs text-muted mt-2 leading-relaxed">Aiming to validate product-market fit
+                immediately with live experiments.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENTORS -->
+    <section class="py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 reveal">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">Your
+            Mentors</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Learn From
+            People <span class="text-ba-orange">Who Built It</span></h2>
+          <p class="font-sans text-muted text-base leading-relaxed mt-6 max-w-2xl mx-auto">Three mentors with real D2C
+            experience — not academics. They've built brands, spent ad budgets, negotiated with suppliers, and helped
+            250+ brands grow.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Akshay -->
+          <div
+            class="bg-white rounded-2xl border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-ba-warm/30">
+              <img src="assets/founders/akshay.jpg" alt="Akshay Banda" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h4 class="font-editorial text-2xl lg:text-3xl text-heading tracking-wide uppercase leading-none">Akshay
+                Banda</h4>
+              <p class="text-accent text-xs font-bold uppercase tracking-wider mt-1.5">Co-Founder &amp; Growth
+                Strategist</p>
+              <p class="font-sans text-sm text-[#222222] mt-4 leading-relaxed flex-grow">Performance marketing, unit
+                economics, analytics, scaling frameworks. 2x founder, Antler Portfolio Founder.</p>
+              <div class="mt-5 pt-4 border-t border-subtle flex flex-wrap gap-1.5">
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">D2C
+                  Growth</span>
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Full
+                  Funnel Marketing</span>
+              </div>
+            </div>
+          </div>
+          <!-- Honey -->
+          <div
+            class="bg-white rounded-2xl border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-ba-warm/30">
+              <img src="assets/founders/honey.jpg" alt="Honey Banda" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h4 class="font-editorial text-2xl lg:text-3xl text-heading tracking-wide uppercase leading-none">Honey
+                Banda</h4>
+              <p class="text-accent text-xs font-bold uppercase tracking-wider mt-1.5">Co-Founder &amp; Brand Growth
+                Specialist</p>
+              <p class="font-sans text-sm text-[#222222] mt-4 leading-relaxed flex-grow">UGC creation, brand building,
+                storytelling, creator partnerships. Has collaborated with Garnier, NewMe, Dot &amp; Key.</p>
+              <div class="mt-5 pt-4 border-t border-subtle flex flex-wrap gap-1.5">
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">UGC
+                  Creation</span>
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Brand
+                  Building</span>
+              </div>
+            </div>
+          </div>
+          <!-- Mahek -->
+          <div
+            class="bg-white rounded-2xl border border-subtle shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-ba-warm/30">
+              <img src="assets/founders/mahek.jpg" alt="Mahek Banda" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h4 class="font-editorial text-2xl lg:text-3xl text-heading tracking-wide uppercase leading-none">Mahek
+                Banda</h4>
+              <p class="text-accent text-xs font-bold uppercase tracking-wider mt-1.5">Luxury Brand Marketing Specialist
+              </p>
+              <p class="font-sans text-sm text-[#222222] mt-4 leading-relaxed flex-grow">Creative strategy, content
+                creation, campaign direction, luxury positioning. Expert in premium storefront communication and brand
+                narratives.</p>
+              <div class="mt-5 pt-4 border-t border-subtle flex flex-wrap gap-1.5">
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Luxury
+                  Brand Marketing</span>
+                <span
+                  class="font-sans text-xs font-semibold text-[#DA4E2D] bg-[#DA4E2D]/10 border border-[#DA4E2D]/20 px-2.5 py-1.5 rounded-full">Creative
+                  Strategy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-20 lg:py-28 bg-ba-warm/30">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8 reveal">
+        <div class="text-center mb-16">
+          <span
+            class="section-label font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#DA4E2D] mb-4">FAQs</span>
+          <h2 class="font-editorial text-4xl lg:text-6xl text-heading tracking-wide uppercase leading-[1.0]">Frequently
+            Asked <span class="text-ba-orange">Questions</span></h2>
+        </div>
+        <div class="space-y-3">
+          <div class="bg-white rounded-2xl border border-subtle shadow-sm overflow-hidden">
+            <button
+              class="w-full flex items-center justify-between p-6 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors">
+              <h4 class="font-display font-bold text-heading text-base pr-4">Do I need a product ready before I join?
+              </h4>
+              <span class="accordion-icon text-accent text-2xl font-light flex-shrink-0 w-7 text-center">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="font-sans text-sm text-muted px-6 pb-6 leading-relaxed">No. Phase 1 covers product selection and
+                validation from scratch. You can join with just an idea — or even just the intention to start a D2C
+                brand.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border border-subtle shadow-sm overflow-hidden">
+            <button
+              class="w-full flex items-center justify-between p-6 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors">
+              <h4 class="font-display font-bold text-heading text-base pr-4">How much budget do I need for ads and
+                tools?</h4>
+              <span class="accordion-icon text-accent text-2xl font-light flex-shrink-0 w-7 text-center">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="font-sans text-sm text-muted px-6 pb-6 leading-relaxed">We recommend a small ad budget (₹5,000 -
+                ₹10,000) for testing and validation. Basic Shopify store plans and utility apps are managed directly by
+                you, using free trials/options where possible.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border border-subtle shadow-sm overflow-hidden">
+            <button
+              class="w-full flex items-center justify-between p-6 text-left accordion-trigger hover:bg-ba-warm/30 transition-colors">
+              <h4 class="font-display font-bold text-heading text-base pr-4">Why join the founding cohort?</h4>
+              <span class="accordion-icon text-accent text-2xl font-light flex-shrink-0 w-7 text-center">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="font-sans text-sm text-muted px-6 pb-6 leading-relaxed">Founding cohort students get the lowest
+                pricing, direct priority access to mentors, and active influence in the community growth phases.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section id="enroll" style="scroll-margin-top: 100px;" class="py-20 lg:py-28 bg-heading reveal">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+        <span class="text-xs font-display font-bold uppercase tracking-widest text-accent">Ready to Start?</span>
+        <h2 class="font-editorial text-5xl lg:text-7xl text-white tracking-wide uppercase leading-[1.0] mt-4">Your Brand
+          Won't <span class="text-ba-orange">Build Itself.</span></h2>
+        <p class="font-sans text-white/60 text-base leading-relaxed mt-6 max-w-xl mx-auto">Starts 18 July 2026 · Mon–Fri
+          · 8–10pm IST · Limited Seats.</p>
+        <p class="font-sans text-white text-xl mt-4">
+          Price: <span class="font-editorial text-3xl text-white/50 line-through mr-2">₹1,49,900</span> <span
+            class="font-editorial text-4xl text-accent font-bold">₹99,900</span> <span
+            class="text-[9px] font-sans text-white/60 uppercase tracking-wider block mt-1">Inclusive of Taxes</span>
+        </p>
+        <a href="https://pages.razorpay.com/pl_So1QqQS66Xjh4t/view" target="_blank" rel="noopener"
+          class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-ba-orangeLight text-white font-display text-sm font-bold uppercase tracking-wider py-4 px-10 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 mt-10">
+          Enroll
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="chrome.js?v=3"></script>
+  <script src="main.js"></script>
+  <script src="animations.js?v=4"></script>
+  <script>
+    // Accordion handler for curriculum weeks and FAQs
+    document.querySelectorAll('.accordion-trigger').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var item = btn.closest('.bg-white, .rounded-xl, .rounded-2xl');
+        var content = item.querySelector('.accordion-content');
+        var icon = btn.querySelector('.accordion-icon');
+        var isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+        if (isOpen) {
+          content.style.maxHeight = '0px';
+          icon.textContent = '+';
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          content.style.maxHeight = content.scrollHeight + 'px';
+          icon.textContent = '−';
+          icon.style.transform = 'rotate(0deg)';
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
